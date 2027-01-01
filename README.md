@@ -1,0 +1,30 @@
+# Nexus Router 0.1.0 Beta
+
+**[Unduh APK (57,5 MB)](https://github.com/nexusdevbot/nexus-router-apk/releases/download/v0.1.0/NexusRouter-0.1.0.apk)**
+
+**9Router jalan langsung di HP Android, tanpa VPS.**
+
+- Satu alamat API untuk banyak provider AI
+- Dasbor 9Router lengkap di dalam aplikasi
+- Tombol Update 9Router, tanpa pasang ulang APK
+- Jika versi baru gagal menyala, otomatis kembali ke versi lama
+- Bisa jalan di latar belakang dan menyala lagi setelah HP restart
+- Bisa dipakai perangkat lain lewat WiFi, wajib API key
+- Tunnel untuk akses dari luar rumah
+
+**Cara pakai**
+
+1. Pasang APK lalu buka. Server menyala sendiri.
+2. Ganti sandi bawaan `123456` di Settings.
+3. Tambah provider dan buat API key.
+4. Isi base URL di aplikasi AI kamu: `http://127.0.0.1:20128/v1`
+
+**Syarat:** Android 8+, HP 64-bit (ARM64), Android System WebView 111+, dan internet.
+
+**Catatan beta:** sudah diuji di Android 14 ARM64 di server, belum di HP fisik. Login akun provider asli, Tailscale, dan MITM belum diuji. Sebagian HP bisa menghentikan aplikasi latar belakang, jadi nyalakan **Keep running in background** di halaman CLI Tools.
+
+Gunakan akun dan API key resmi. Dengan memasang aplikasi ini, kamu menyetujui [Ketentuan Layanan](https://github.com/nexusdevbot/nexus-router-apk/blob/main/KETENTUAN.md).
+
+Dibuat dengan 9Router (MIT). Bukan produk resmi 9Router.
+
+SHA-256: `881425fa35931ad0f98b47e7b46409b3a5abe4db694938644e6f19f17b5f0a44`
