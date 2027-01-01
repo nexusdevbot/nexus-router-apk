@@ -1,6 +1,6 @@
-# Nexus Router 0.1.1 Beta
+# Nexus Router 0.1.2 Beta
 
-**[Unduh APK (57,5 MB)](https://github.com/nexusdevbot/nexus-router-apk/releases/download/v0.1.1/NexusRouter-0.1.1.apk)**
+**[Unduh APK (57,5 MB)](https://github.com/nexusdevbot/nexus-router-apk/releases/download/v0.1.2/NexusRouter-0.1.2.apk)**
 
 **9Router jalan langsung di HP Android, tanpa VPS.**
 
@@ -12,7 +12,7 @@
 - Bisa dipakai perangkat lain lewat WiFi, wajib API key
 - Tunnel untuk akses dari luar rumah
 
-**Baru di 0.1.1:** kontak pengembang, channel, dan grup Telegram ada di dalam aplikasi. Pengguna 0.1.0 cukup pasang APK ini di atasnya.
+**Perbaikan di 0.1.2:** Tunnel tidak lagi sering dilaporkan gagal padahal alamatnya sudah aktif, dan koneksi ke sebagian provider tidak macet lama saat jaringan memblokir DNS Google. Pengguna versi lama cukup pasang APK ini di atasnya.
 
 **Cara pakai**
 
@@ -23,7 +23,7 @@
 
 **Syarat:** Android 8+, HP 64-bit (ARM64), Android System WebView 111+, dan internet.
 
-**Catatan beta:** Tunnel kadang dilaporkan gagal (`Health check timeout`) walau alamatnya sudah aktif. Jika muncul, tunggu sebentar lalu muat ulang halaman Endpoint. sudah diuji di Android 14 ARM64 di server, belum di HP fisik. Login akun provider asli, Tailscale, dan MITM belum diuji. Sebagian HP bisa menghentikan aplikasi latar belakang, jadi nyalakan **Keep running in background** di halaman CLI Tools.
+**Catatan beta:** Sudah diuji di Android 14 ARM64 di server, belum di HP fisik. Login akun provider asli, Tailscale, dan MITM belum diuji. Sebagian HP bisa menghentikan aplikasi latar belakang, jadi nyalakan **Keep running in background** di halaman CLI Tools.
 
 **Kontak & komunitas**
 
@@ -35,4 +35,4 @@ Gunakan akun dan API key resmi. Dengan memasang aplikasi ini, kamu menyetujui [K
 
 Dibuat dengan 9Router (MIT). Bukan produk resmi 9Router.
 
-SHA-256: `c81e88dab43e5cffbbf581a4f48e797012e43fc4b640720bc1e0049a533c3e71`
+SHA-256: `7b901834ff0823b85015abdd0d38e702c3f1f7df42e5e17d6fc3a42c78bc2a5d`
