@@ -23,6 +23,12 @@
 
 **Catatan beta:** sudah diuji di Android 14 ARM64 di server, belum di HP fisik. Login akun provider asli, Tailscale, dan MITM belum diuji. Sebagian HP bisa menghentikan aplikasi latar belakang, jadi nyalakan **Keep running in background** di halaman CLI Tools.
 
+**Kontak & komunitas**
+
+- Pengembang: [@tokonexus](https://t.me/tokonexus)
+- Channel: [@tunelling](https://t.me/tunelling)
+- Grup diskusi: [@diskusitunelling](https://t.me/diskusitunelling)
+
 Gunakan akun dan API key resmi. Dengan memasang aplikasi ini, kamu menyetujui [Ketentuan Layanan](https://github.com/nexusdevbot/nexus-router-apk/blob/main/KETENTUAN.md).
 
 Dibuat dengan 9Router (MIT). Bukan produk resmi 9Router.
